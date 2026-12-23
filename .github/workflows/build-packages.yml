@@ -1,16 +1,12 @@
 name: Build All Packages
 
 on:
-  push:
-    tags:
-      - '*'
   workflow_dispatch:
     inputs:
       version:
         description: 'Version to build (leave empty for auto)'
         required: false
         type: string
-
 jobs:
   prepare:
     runs-on: ubuntu-latest
