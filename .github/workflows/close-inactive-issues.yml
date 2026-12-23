@@ -2,6 +2,9 @@ name: Close inactive issues
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "5 0 * * *"
+
 jobs:
   close-issues:
     runs-on: ubuntu-latest
